@@ -2,3 +2,7 @@ node_modules/
 *.log
 pnpm-lock.yaml
 arxiv_uplift_*.json
+
+# 工作区临时分析脚本（不属于插件）
+_analyze.mjs
+_pcscan.mjs
