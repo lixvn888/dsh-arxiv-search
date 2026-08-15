@@ -1,0 +1,32 @@
+{
+  "name": "dsh-arxiv-search",
+  "version": "0.1.0",
+  "description": "arXiv search tool plugin for the DeepSeek Harness: query the arXiv preprint API and get structured paper results.",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "arxiv",
+    "search",
+    "tool"
+  ],
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6",
+    "fast-xml-parser": "^5.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

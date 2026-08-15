@@ -1,0 +1,11 @@
+{
+  "name": "dsh-arxiv-search",
+  "description": "arXiv search tool for the DeepSeek Harness: search preprints and get structured results",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-arxiv-search",
+    "inject": [
+      "tools"
+    ]
+  }
+}
